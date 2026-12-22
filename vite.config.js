@@ -1,13 +1,10 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
-
-// https://vitejs.dev/config/
 export default defineConfig({
+  base: '/FocuState/',
   plugins: [react()],
   define: {
-    global: 'window', // <--- THIS LINE PREVENTS THE WHITE SCREEN CRASH
+    global: 'window',
   },
   worker: {
-    format: 'es'
-  }
+    format: 'es',
+  },
 })
